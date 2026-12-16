@@ -1,0 +1,14 @@
+{
+  "name": "dsa-sync",
+  "version": "1.0.0",
+  "private": true,
+  "description": "DSA Sync - one place to discover every coding contest, one calendar to never miss one.",
+  "scripts": {
+    "install:all": "npm install --prefix server && npm install --prefix client",
+    "dev:server": "npm run dev --prefix server",
+    "dev:client": "npm run dev --prefix client",
+    "test": "npm test --prefix server && npm test --prefix client",
+    "build": "npm run build --prefix client"
+  },
+  "engines": { "node": ">=18.18" }
+}

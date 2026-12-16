@@ -1,0 +1,13 @@
+{
+  "meta": { "limit": 100, "offset": 0, "total_count": 5 },
+  "objects": [
+    { "id": 1001, "event": "Codeforces Round 999 (Div. 2)", "href": "https://codeforces.com/contests/999", "resource": { "id": 1, "name": "codeforces.com" }, "start": "2026-12-12T14:35:00", "end": "2026-12-12T16:35:00", "duration": 7200 },
+    { "id": 1002, "event": "Weekly Contest 500", "href": "https://leetcode.com/contest/weekly-contest-500", "resource": { "id": 102, "name": "leetcode.com" }, "start": "2026-12-13T02:30:00", "end": "2026-12-13T04:00:00", "duration": 5400 },
+    { "id": 1003, "event": "Starters 200", "href": "https://www.codechef.com/START200", "resource": { "id": 2, "name": "codechef.com" }, "start": "2026-12-16T14:30:00", "end": null, "duration": 9000 },
+    { "id": 1004, "event": "AtCoder Beginner Contest 400", "href": "https://atcoder.jp/contests/abc400", "resource": { "id": 93, "name": "atcoder.jp" }, "start": "2026-12-14T12:00:00", "end": "2026-12-14T13:40:00", "duration": 6000 },
+    { "id": 1005, "event": "Broken Contest", "href": "not a url", "resource": { "id": 1, "name": "codeforces.com" }, "start": "garbage", "end": "2026-12-14T13:40:00", "duration": 6000 },
+    { "id": 1001, "event": "Codeforces Round 999 (Div. 2)", "href": "https://codeforces.com/contests/999", "resource": { "id": 1, "name": "codeforces.com" }, "start": "2026-12-12T14:35:00", "end": "2026-12-12T16:35:00", "duration": 7200 },
+    "not-an-object",
+    { "event": "no id at all", "resource": { "name": "codeforces.com" } }
+  ]
+}
